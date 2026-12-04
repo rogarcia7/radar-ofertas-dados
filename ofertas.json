@@ -9673,5 +9673,22 @@
     "status": "candidato",
     "fonte": "automatico",
     "criadoEm": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "nicho": "receitas / alimentação (saladas)",
+    "pagina": "Produto Saladas",
+    "promessa": "Material em PDF com receitas de saladas, nicho de alimentação (fora do padrão educação infantil dos demais candidatos)",
+    "link": "https://produtosaladas.lovable.app/",
+    "anunciosAtivos": 0,
+    "diasNoAr": 0,
+    "numAnunciantes": 0,
+    "precoOrigem": 0,
+    "formatoEntrega": "PDF",
+    "categoria": "white",
+    "comoAchei": "WebSearch, busca: \"lovable.app\" atividades PDF kit",
+    "observacao": "Snippet confirma apenas que a página entrega material em PDF sobre receitas de saladas. Nome real da página/marca, promessa exata, preço, anúncios ativos, dias no ar e número de anunciantes não verificados — checar manualmente abrindo o link direto (WebFetch bloqueado neste ambiente).",
+    "status": "candidato",
+    "fonte": "automatico",
+    "criadoEm": "2026-12-04T11:56:16.000Z"
   }
 ]
