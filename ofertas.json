@@ -9826,5 +9826,22 @@
     "status": "candidato",
     "fonte": "automatico",
     "criadoEm": "2026-12-05T11:55:35.000Z"
+  },
+  {
+    "nicho": "psicologia infantil / terapia lúdica",
+    "pagina": "Kit Consultório Lúdico — +80 Recursos Terapêuticos",
+    "promessa": "+80 recursos terapêuticos para psicólogas infantis (kit completo), variante v2 do produto Kit Consultório Lúdico",
+    "link": "https://kit-consultorio-ludico-v2.vercel.app/",
+    "anunciosAtivos": 0,
+    "diasNoAr": 0,
+    "numAnunciantes": 0,
+    "precoOrigem": 37.9,
+    "formatoEntrega": "",
+    "categoria": "white",
+    "comoAchei": "WebSearch, busca: \"kit de atividades\" \"R$17\" OR \"R$ 17\" pdf vercel.app",
+    "observacao": "Preço R$37,90 citado no snippet do WebSearch para o kit completo (+80 recursos); formato de entrega, anúncios ativos, dias no ar e número de anunciantes não verificados — checar manualmente. É uma variante v2 (link diferente) do produto já cadastrado kitconsultorioludico.vercel.app (+160 recursos, R$19,90) — produto e landing page distintos, mesma marca/família.",
+    "status": "candidato",
+    "fonte": "automatico",
+    "criadoEm": "2026-12-06T11:56:48.000Z"
   }
 ]
